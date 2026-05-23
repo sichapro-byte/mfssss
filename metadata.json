@@ -1,0 +1,8 @@
+{
+  "name": "Drive-Thru Speedrun",
+  "description": "Enter the wildest Drive Thru you've experienced. A voice-based speedrun game where you must order the right items before the timer runs out, powered by Gemini Audio 2 Audio.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
